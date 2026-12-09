@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `bind` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # bind
 
 **SQL injection, stopped the one correct way — bound parameters — proven both ways in CI.**
